@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+*.docx
+*.pdf
+*.zip
+*.html
+work*/
+scratch/
+.venv/
+venv/
+# 论文与检测报告的工作文件（含原文/标红段/改写稿），一律不入库
+*.json
+*.txt
+red_paragraphs.json
+chunk_in_*.json
+chunk_out_*.json
+diagnosis.json
+single_rewrites.json
+harvest*.json
+!requirements.txt
